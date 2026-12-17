@@ -1,0 +1,301 @@
+\documentclass[a4paper,11pt]{article} % a4paper is more common internationally; use letterpaper if you prefer
+
+% ------------------------------------------------
+% Packages
+% ------------------------------------------------
+\usepackage[english]{babel}
+\usepackage[empty]{fullpage}
+\usepackage{geometry}
+\geometry{left=0.66in,right=0.66in,top=0.66in,bottom=0.66in}
+
+\usepackage[T1]{fontenc}
+\usepackage[scaled]{helvet}
+\renewcommand\familydefault{\sfdefault}
+
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{academicons}
+\usepackage{amsmath}
+\usepackage{ragged2e}
+\usepackage{soul}
+
+% ------------------------------------------------
+% Page style
+% ------------------------------------------------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+\raggedbottom
+% \raggedright % Commented out to allow justified text where \justifying is used
+\setlength{\tabcolsep}{0in}
+
+% ------------------------------------------------
+% Colors
+% ------------------------------------------------
+\definecolor{primarycolor}{RGB}{0,0,0} % Black
+
+% ------------------------------------------------
+% Section formatting
+% ------------------------------------------------
+\titleformat{\section}{\Large\bfseries\scshape\color{primarycolor}}{}{0em}{}[\color{primarycolor}\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{6pt}
+\titleformat{\subsection}{\large\bfseries\color{primarycolor}}{}{0em}{}
+\titlespacing*{\subsection}{0pt}{8pt}{4pt}
+
+% ------------------------------------------------
+% Custom commands
+% ------------------------------------------------
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{#2} \\
+      \textit{#3} & \textit{#4} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingList}{%
+  \begin{itemize}[leftmargin=0.15in, label={}, itemsep=2pt, topsep=2pt]%
+}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+% Custom command for research interests
+\newcommand{\resumeInterests}[1]{\small #1}
+
+% ------------------------------------------------
+% Document
+% ------------------------------------------------
+\begin{document}
+
+% ------------------------------------------------
+% Header
+% ------------------------------------------------
+\begin{center}
+    {\Huge\bfseries Mohammad Amin Faraji} \\[4pt]
+    \small
+    \href{mailto:frjnima@gmail.com}{\faEnvelope\; frjnima@gmail.com} $|$
+    \href{https://NimaFrj.github.io}{\faGlobe\; Personal Site} $|$
+    \href{https://linkedin.com/in/nimafaraji}{\faLinkedin\; LinkedIn} $|$
+    \href{https://scholar.google.com/citations?user=h4BYWtAAAAAJ&hl=en}{\faGraduationCap\; Google Scholar} $|$
+    \faMapMarker*\; Sofia, Bulgaria
+    % Optionally add location:
+    % $|$ Sofia, Bulgaria
+\end{center}
+
+% ------------------------------------------------
+% Summary
+% ------------------------------------------------
+%%%\section{Summary}
+%%%\resumeSubHeadingList
+%\justifying
+%\small
+%Mechanical Engineering Master's graduate with a focus in computational mechanics, optimization, and data-driven methods. Four peer-reviewed journal papers. Proficient with FEA software, machine learning frameworks, and scientific programming for simulation and modeling.
+%\resumeSubHeadingListEnd
+
+% ------------------------------------------------
+% Education
+% ------------------------------------------------
+\section{Education}
+\small
+\resumeSubHeadingList
+  \resumeSubheading
+    {University of Tehran}{Tehran, Iran}
+    {MS in Mechanical Engineering}{2019 -- 2022}
+    \begin{itemize}[leftmargin=*]
+        \item Thesis: Investigating auxetic spoke geometry on the optimization of non-pneumatic tire (NPT) performance.
+        \item GPA: 3.3/4.0
+        \item Focus Areas: Multi-objective optimization, Data-driven design, Discrete/finite element modeling, Additive manufacturing of smart structures.
+    \end{itemize}
+  \resumeSubheading
+    {Bu-Ali Sina University}{Hamedan, Iran}
+    {BS in Mechanical Engineering}{2015 -- 2019}
+    \begin{itemize}[leftmargin=*]
+        \item Capstone Project: Optimization of corrugated auxetic lattice sheets using design of experiment methods.
+    \end{itemize}
+\resumeSubHeadingListEnd
+\normalsize
+
+% ------------------------------------------------
+% Research Interests
+% ------------------------------------------------
+\section{Research Interests}
+\resumeSubHeadingList
+\resumeItem{%
+  \resumeInterests{Computational mechanics $\bullet$ Bio-inspired lattice structures $\bullet$ Physics-informed and data-driven methods in constitutive modeling $\bullet$ Granular materials $\bullet$ Thermal energy storage}%
+}
+\resumeSubHeadingListEnd
+
+% ------------------------------------------------
+% Publications
+% ------------------------------------------------
+\section{Publications}
+ 
+\small\textit{H-index of 4 and 39 citations; first author on 4 of 5 publications, including three Q1 journal articles, one Q2 journal article, and one conference paper.}
+ 
+\subsection{Peer-Reviewed Journal Papers}
+ 
+\resumeSubHeadingList
+ 
+\justifying
+ 
+  \resumeItem{
+    \textbf{Enhancing hydrogel predictive modeling: an augmented neural network approach for swelling dynamics in pH-responsive hydrogels.} \\
+    \textit{\textbf{Mohammad Amin Faraji}}, Mahdi Askari-Sedeh, Ali Zolfagharian, Mostafa Baghani –
+    \textit{Applied Mathematics and Mechanics (English Edition)}, 46, 1787--1808 (2025).
+    \small\href{https://doi.org/10.1007/s10483-025-3290-9}{\ul{doi: 10.1007/s10483-025-3290-9}} \\
+    \textit{Applied Mathematics and Mechanics}: Q1 journal $\cdot$ Impact Factor 4.8 (2024) $\cdot$ Citations: 16 (Google Scholar, December, 2026)
+  }
+ 
+  \resumeItem{
+    \textbf{Physics-Informed Neural Network Modeling of Inflating Dielectric Elastomer Tubes for Energy Harvesting Applications.} \\
+    Mahdi Askari-Sedeh, \textit{\textbf{Mohammad Amin Faraji}}, Mohamad Baniardalan, E. Choi, Ali Ostadrahimi, Mostafa Baghani –
+    \textit{Polymers}, 17(17), 2329 (2025).
+    \small\href{https://doi.org/10.3390/polym17172329}{\ul{doi: 10.3390/polym17172329}} \\
+    \textit{Polymers}: Q1 journal $\cdot$ Impact Factor 4.9 (2024) $\cdot$ Citations: 13 (Google Scholar, December, 2026)
+  }
+ 
+  \resumeItem{
+    \textbf{Enhancing non-pneumatic tire performance with bio-inspired designs: a multi-objective optimization method.} \\
+    \textit{\textbf{Mohammad Amin Faraji}}, Mahdi Shaban, Hashem Mazaheri –
+    \textit{Journal of the Brazilian Society of Mechanical Sciences and Engineering}, 47, 369 (2025).
+    \small\href{https://doi.org/10.1007/s40430-025-05604-y}{\ul{doi: 10.1007/s40430-025-05604-y}} \\
+    \textit{Journal of the Brazilian Society of Mechanical Sciences and Engineering}: Q2 journal $\cdot$ Impact Factor 2.1 (2024) $\cdot$ Citations: 4 (Google Scholar, December, 2026)
+  }
+ 
+  \resumeItem{
+    \textbf{Stacked Ensemble Regression Model for Prediction of Furan in Transformers.} \\
+    \textit{\textbf{Mohammad Amin Faraji}}, Alireza Shooshtari, Ayman El-Hag –
+    \textit{Energies}, 16(22), 7656 (2023).
+    \small\href{https://doi.org/10.3390/en16227656}{\ul{doi: 10.3390/en16227656}} \\
+    \textit{Energies}: Q1 journal (Control and Optimization) $\cdot$ Impact Factor 3.2 (2024) $\cdot$ Citations: 5 (Google Scholar, December, 2026)
+  }
+ 
+\resumeSubHeadingListEnd
+ 
+ 
+ 
+\subsection{Conference Papers}
+ 
+\resumeSubHeadingList
+ 
+  \resumeItem{\textbf{Investigation of the characteristics of a non-pneumatic tire with different spoke shapes.} \\
+  \textit{\textbf{Mohammad Amin Faraji}}, Alireza Daneshmehr – The 30th International Conference of Iranian Society of Mechanical Engineers (ISME), 2022. Citations: 1 (ResearchGate, December, 2026).
+ \small\href{https://www.researchgate.net/publication/366836357_Investigation_on_the_characteristics_of_a_Non-Pneumatic_tire_with_different_spoke_shapes}{\ul{View paper}}}
+ 
+\resumeSubHeadingListEnd
+
+
+% ------------------------------------------------
+% Research & Professional Experience
+% ------------------------------------------------
+\section{Research \& Professional Experience}
+\small
+\resumeSubHeadingList
+\resumeSubheading
+{PhD Researcher}{Oct 2026 -- Present}
+{Institute of Mechanics, Bulgarian Academy of Sciences}{Sofia, Bulgaria}
+\begin{itemize}[leftmargin=*]
+  \item Study the thermo-mechanical behavior of granular beds in packed-bed thermal energy storage (TES) systems under thermal cycling, as part of the SNSF-funded PROMYS project.
+  \item Develop discrete element (DEM) models in YADE and continuum finite element models with hypoplastic constitutive laws to predict particle-scale and bed-scale response.
+\end{itemize}
+\resumeSubheading
+{3D Printing Specialist / Research Assistant}{Jan 2023 -- May 2026}
+{Bu-Ali Sina University}{Hamedan, Iran}
+\begin{itemize}[leftmargin=*]
+  \item Manage the full 3D printing workflow for research prototypes, from concept development and CAD design to final production and post-processing.
+ % \item Support research on mechanical structures by fabricating test specimens and coordinating experimental tests.
+  \item Mentor master's students in thesis research and experimental testing of models.
+\end{itemize}
+\resumeSubHeadingListEnd
+\normalsize
+
+% ------------------------------------------------
+% Teaching Experience
+% ------------------------------------------------
+\section{Teaching Experience}
+\small
+\resumeSubHeadingList
+  \resumeSubheading
+    {Teaching Assistant – Artificial Intelligence}{2024}
+    {Bu-Ali Sina University}{Hamedan, Iran}
+    \begin{itemize}[leftmargin=*]
+      \item Assisted in grading assignments and exams and held problem-solving sessions on core AI and machine learning concepts.
+ %     \item Provided guidance on the implementation of algorithms in Python.
+    \end{itemize}
+  \resumeSubheading
+    {Workshop Instructor – Application of Machine Learning in Tabular Data in Engineering}{2022}
+    {University of Tehran}{Tehran, Iran}
+    \begin{itemize}[leftmargin=*]
+      \item Designed and delivered a hands-on workshop on machine learning methods for engineering datasets using Python and scikit-learn.
+      \item Guided participants through end-to-end workflows from data preprocessing to model evaluation.
+    \end{itemize}
+  \resumeSubheading
+    {Teaching Assistant – Dynamics and Control Systems Simulation}{2018}
+    {Bu-Ali Sina University}{Hamedan, Iran}
+    \begin{itemize}[leftmargin=*]
+      \item Supported lab sessions on dynamic system modeling and control system simulation using MATLAB/Simulink.
+      \item Assisted students with numerical implementation and interpretation of simulation results.
+    \end{itemize}
+\resumeSubHeadingListEnd
+\normalsize
+
+% ------------------------------------------------
+% Selected Projects
+% ------------------------------------------------
+\section{Selected Projects}
+\resumeSubHeadingList
+\justifying
+  \resumeItem{\textbf{Taguchi Design of Experiment for Non-Pneumatic Tires:} Applied Taguchi design of experiments to enhance vertical stiffness and reduce weight of a non-pneumatic tire with re-entrant auxetic cells using finite element analysis.}
+  \resumeItem{\textbf{Machine Learning for Auxetic Metamaterials Design:} Developed a data-driven model to efficiently design auxetic metamaterials with target Poisson's ratios, validated through experiments and numerical simulations.}
+  \resumeItem{\textbf{Cylindrical Composite Structure Subjected to High-Velocity Impact:} Investigation of structural modifications on the energy absorption of cylindrical composite structures subjected to high-velocity impact using numerical modeling.}
+\resumeSubHeadingListEnd
+
+% ------------------------------------------------
+% Honors and Awards
+% ------------------------------------------------
+\section{Honors and Awards}
+\resumeSubHeadingList
+\justifying
+  \resumeItem{\textbf{Full Scholarship for Graduate Studies} (2019): Ranked 43rd among 10,000+ participants (top 0.5\%) in the Nationwide Universities Entrance Exam for Graduate Study in Mechanical Engineering.}
+  \resumeItem{\textbf{Full Scholarship for Undergraduate Studies} (2014): Ranked in the top 0.5\% among 400,000+ participants in the Nationwide Universities Entrance Exam for Undergraduate Study.}
+  \resumeItem{\textbf{Mathematics Olympiad Stage 2} (2010): Qualified for Stage 2 of the National Mathematics Olympiad, representing the top 5\% of participants.}
+\resumeSubHeadingListEnd
+
+% ------------------------------------------------
+% Skills
+% ------------------------------------------------
+\section{Skills}
+\resumeSubHeadingList
+  \resumeItem{\textbf{Simulation \& CAD:} ABAQUS, ANSYS, YADE, SolidWorks}
+  \resumeItem{\textbf{Scientific Computing:} MATLAB, Python, FORTRAN, C (basic)}
+  \resumeItem{\textbf{AI \& Data Science:} TensorFlow, PyTorch, scikit-learn, NumPy, Pandas}
+  \resumeItem{\textbf{Other:} Minitab, LaTeX}
+\resumeSubHeadingListEnd
+
+% ------------------------------------------------
+% Certifications \& Test Scores
+% ------------------------------------------------
+\section{Certifications \& Test Scores}
+\resumeSubHeadingList
+  \resumeItem{\textbf{IELTS:} Overall 7.0 (Listening 7.0, Reading 7.5, Writing 6.5, Speaking 7.5) – CEFR level C1.}
+  \resumeItem{\textbf{GRE General Test:} 314 (Quantitative 162, Verbal 152, Analytical Writing 3.5).}
+  \resumeItem{\textbf{Online Courses (Coursera):} 
+    \href{https://www.coursera.org/account/accomplishments/records/HDWFAU6S4ETN}{Machine Learning}, 
+    \href{https://www.coursera.org/account/accomplishments/specialization/3HYNUD9CXW3B}{Mathematics for Machine Learning}, 
+    \href{https://www.coursera.org/account/accomplishments/professional-cert/L4A87YKBYYGM}{DeepLearning.AI TensorFlow Developer}.}
+\resumeSubHeadingListEnd
+
+
+\end{document}

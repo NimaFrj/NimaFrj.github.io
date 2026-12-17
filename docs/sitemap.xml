@@ -1,31 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://nimafrj.github.io/pdf/transformer-paper4.html</loc>
-    <lastmod>2025-10-11T09:35:03.102Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nimafrj.github.io/index.html</loc>
-    <lastmod>2025-10-11T14:16:22.848Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nimafrj.github.io/Blog/posts/post-with-code/index.html</loc>
-    <lastmod>2025-10-11T09:35:03.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nimafrj.github.io/Blog/about.html</loc>
-    <lastmod>2025-10-11T09:35:02.998Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nimafrj.github.io/Blog/index.html</loc>
-    <lastmod>2025-10-11T09:35:02.999Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nimafrj.github.io/Blog/posts/welcome/index.html</loc>
-    <lastmod>2025-10-11T09:35:03.000Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nimafrj.github.io/pdf/pdf.html</loc>
-    <lastmod>2025-10-11T09:35:03.102Z</lastmod>
-  </url>
+  <url><loc>https://nimafrj.github.io/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://nimafrj.github.io/cv/Mohammad_Amin_Faraji_CV.pdf</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>
