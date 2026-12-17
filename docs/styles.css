@@ -91,7 +91,7 @@ img { display: block; max-width: 100%; }
 .hero h1 em { font-style: italic; font-weight: 700; color: var(--ink-2); }
 .hero-body { display: grid; grid-template-columns: 230px 1.15fr 1fr; gap: 48px; align-items: start; }
 .portrait { margin: 0; }
-.portrait img { width: 100%; height: auto; filter: grayscale(100%) contrast(1.02); }
+.portrait img { width: 100%; height: auto; aspect-ratio: 600 / 960; object-fit: cover; }
 .portrait figcaption { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-3); margin-top: 12px; line-height: 1.5; }
 .lede { font-size: 19px; line-height: 1.55; color: var(--ink-2); max-width: 56ch; }
 .lede p { margin: 0 0 14px; }
