@@ -11,7 +11,7 @@
   paint();
   btn.addEventListener('click', function () {
     root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
-    try { localStorage.setItem('nf-theme', root.dataset.theme); } catch (e) {}
+    try { localStorage.setItem('nf-theme-v2', root.dataset.theme); } catch (e) {}
     paint();
   });
 })();

@@ -8,7 +8,7 @@
 <meta name="author" content="Mohammad Amin Faraji">
 <link rel="canonical" href="https://nimafrj.github.io/">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#0E0D0C">
+<meta name="theme-color" content="#F6F2EA">
 
 <!-- Social previews -->
 <meta property="og:type" content="profile">
@@ -39,7 +39,7 @@
   "alternateName": ["Nima Faraji", "Amin Faraji", "Mohammad Amin (Nima) Faraji", "M. A. Faraji"],
   "url": "https://nimafrj.github.io/",
   "image": "https://nimafrj.github.io/assets/img/mohammad-amin-nima-faraji.jpg",
-  "email": "mailto:frjnima@gmail.com",
+  "email": "mailto:afaraji@imbm.bas.bg",
   "jobTitle": "PhD Researcher",
   "worksFor": {
     "@type": "ResearchOrganization",
@@ -63,8 +63,8 @@
   // Apply the saved theme before the page paints, so there is no flash.
   (function () {
     var t = null;
-    try { t = localStorage.getItem('nf-theme'); } catch (e) {}
-    document.documentElement.dataset.theme = (t === 'light' || t === 'dark') ? t : 'dark';
+    try { t = localStorage.getItem('nf-theme-v2'); } catch (e) {}
+    document.documentElement.dataset.theme = (t === 'light' || t === 'dark') ? t : 'light';
   })();
 </script>
 </head>
@@ -73,15 +73,22 @@
 <header class="nav">
   <a class="nav-mark" href="#top" aria-label="Back to top"><span>MA</span><span>·</span><span>FARAJI</span><em>●</em></a>
   <nav class="nav-links" aria-label="Sections">
-    <a href="#background">Background</a>
+    <a href="#background">Education</a>
     <a href="#research">Research</a>
     <a href="#publications">Publications</a>
     <a href="#news">News</a>
     <a href="#contact">Contact</a>
   </nav>
+  <nav class="nav-links mobile" aria-label="Sections">
+    <a href="#background">Education</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Papers</a>
+    <a href="#news">News</a>
+    <a href="#contact">Contact</a>
+  </nav>
   <div class="nav-right">
     <span class="where">Sofia, BG</span>
-    <button class="theme" id="theme-toggle" type="button" aria-label="Switch between dark and light theme">DARK</button>
+    <button class="theme" id="theme-toggle" type="button" aria-label="Switch between dark and light theme">LIGHT</button>
   </div>
 </header>
 
@@ -124,7 +131,7 @@
         <a href="https://www.linkedin.com/in/nimafaraji/" target="_blank" rel="noopener me">LinkedIn ↗</a>
         <a href="https://x.com/darvacki" target="_blank" rel="noopener me">X ↗</a>
         <a href="cv/Mohammad_Amin_Faraji_CV.pdf" target="_blank" rel="noopener">CV (PDF) ↓</a>
-        <a href="mailto:frjnima@gmail.com">Email</a>
+        <a href="mailto:afaraji@imbm.bas.bg">Email</a>
       </nav>
     </div>
 
@@ -139,7 +146,7 @@
       </ul>
       <div class="stats" aria-label="Publication record, December 2026">
         <div><b>6</b><span>Papers</span></div>
-        <div><b>39</b><span>Citations</span></div>
+        <div><b>40</b><span>Citations</span></div>
         <div><b>4</b><span>h-index</span></div>
       </div>
     </aside>
@@ -149,7 +156,7 @@
 <!-- ============ FEATURED ============ -->
 <section class="section" id="featured">
   <div class="section-head">
-    <div class="section-label">§ 01 · <span>Featured</span></div>
+    <div class="section-label"><span class="n">01</span><span>Featured</span></div>
     <h2>Recent work.</h2>
   </div>
   <article class="featured">
@@ -179,8 +186,8 @@
 <!-- ============ BACKGROUND ============ -->
 <section class="section" id="background">
   <div class="section-head">
-    <div class="section-label">§ 02 · <span>Background</span></div>
-    <h2>Education and <em>appointments.</em></h2>
+    <div class="section-label"><span class="n">02</span><span>Background</span></div>
+    <h2>Education.</h2>
   </div>
 
   <div class="timeline">
@@ -244,7 +251,7 @@
 <!-- ============ RESEARCH ============ -->
 <section class="section" id="research">
   <div class="section-head">
-    <div class="section-label">§ 03 · <span>Research</span></div>
+    <div class="section-label"><span class="n">03</span><span>Research</span></div>
     <h2>What I work on.</h2>
   </div>
 
@@ -311,10 +318,13 @@
 <!-- ============ PUBLICATIONS ============ -->
 <section class="section" id="publications">
   <div class="section-head">
-    <div class="section-label">§ 04 · <span>Publications</span></div>
+    <div class="section-label"><span class="n">04</span><span>Publications</span></div>
     <h2>Papers, <em>most recent first.</em></h2>
   </div>
-  <p class="pub-summary">6 papers · 4 journal articles, 2 conference papers · first author on 5 · Click a title to see authors, a short summary and links.</p>
+  <div class="pub-bar">
+    <p class="pub-summary">6 papers · 4 journal articles, 2 conference papers · first author on 5 · 40 citations. Click a title for authors, a short summary and links.</p>
+    <a class="btn ghost" href="https://scholar.google.com/citations?user=h4BYWtAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile ↗</a>
+  </div>
 
   <div class="list" id="pubs">
     <article class="entry">
@@ -409,7 +419,7 @@
 <!-- ============ NEWS ============ -->
 <section class="section" id="news">
   <div class="section-head">
-    <div class="section-label">§ 05 · <span>News</span></div>
+    <div class="section-label"><span class="n">05</span><span>News</span></div>
     <h2>Recent entries: <em>positions, papers, talks.</em></h2>
   </div>
 
@@ -505,7 +515,7 @@
 
 <!-- ============ CONTACT ============ -->
 <footer class="footer" id="contact">
-  <h2>Say hello.<br><a href="mailto:frjnima@gmail.com">frjnima@gmail.com</a></h2>
+  <h2>Say hello.<br><a href="mailto:afaraji@imbm.bas.bg">afaraji@imbm.bas.bg</a></h2>
   <div class="meta">
     <a href="https://scholar.google.com/citations?user=h4BYWtAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar ↗</a><br>
     <a href="https://github.com/NimaFrj" target="_blank" rel="noopener">GitHub ↗</a><br>
