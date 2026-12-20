@@ -82,7 +82,7 @@ img { display: block; max-width: 100%; }
 .hero-meta .dot { width: 8px; height: 8px; background: var(--accent); }
 .hero h1 {
   font-family: var(--display); font-weight: 800; font-stretch: 110%;
-  font-size: clamp(38px, 5.4vw, 76px); line-height: 1; letter-spacing: -0.035em;
+  font-size: clamp(38px, 5.4vw, 76px); line-height: 1.15; letter-spacing: -0.035em;
   margin: 0 0 48px; max-width: 18ch; text-wrap: balance;
 }
 .hero h1 em { font-style: italic; font-weight: 700; color: var(--ink-2); }
